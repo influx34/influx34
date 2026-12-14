@@ -1,0 +1,31 @@
+<p align="center"><img src="./assets/influx.png" width="100%" alt="Influx"></p>
+
+## Selected projects
+
+<a href="https://github.com/influx34/iyilik-hamlesi-source"><img align="right" src="./assets/iyilik-hamlesi.png" width="112" alt="İyilik Hamlesi playing cards"></a>
+
+### [İyilik Hamlesi](https://github.com/influx34/iyilik-hamlesi-source)
+
+**Strategy card game** &nbsp; · &nbsp; JavaScript, WebSockets, Cloudflare Workers
+
+Spend a resource now to skip a risky draw, or save it for the next auction? Two to eight players compete for three shared goals. The same game engine runs online rooms and offline play on one device.
+
+[Explore the code](https://github.com/influx34/iyilik-hamlesi-source) &nbsp; · &nbsp; [Download the offline game](https://github.com/influx34/iyilik-hamlesi-source/archive/refs/heads/main.zip) &nbsp; · &nbsp; [Rules in Turkish](https://github.com/influx34/iyilik-hamlesi-source/blob/main/docs/Iyilik_Hamlesi_Kural_Kitapcigi_v1_4.md)
+
+<br clear="right">
+
+<a href="https://github.com/influx34/village-management"><img align="right" src="./assets/village-management.png" width="112" alt="Village Management"></a>
+
+### [Village Management](https://github.com/influx34/village-management)
+
+**Minecraft mod** &nbsp; · &nbsp; Java, Fabric, Minecraft 1.20.1
+
+Assign villagers one of seven professions, pay for shifts and watch them work. A shared village economy connects the farmer's harvest, the merchant's orders and the goods each villager wants to buy.
+
+[Explore the code](https://github.com/influx34/village-management) &nbsp; · &nbsp; [Latest release](https://github.com/influx34/village-management/releases/latest) &nbsp; · &nbsp; [In-game screenshots](https://github.com/influx34/village-management#seven-professions)
+
+<br clear="right">
+
+---
+
+<p align="center"><a href="https://github.com/influx34?tab=repositories">All repositories</a> &nbsp; · &nbsp; <a href="https://www.curseforge.com/members/influx">CurseForge</a></p>
