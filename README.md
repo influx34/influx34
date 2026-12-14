@@ -28,4 +28,8 @@ Assign villagers one of seven professions, pay for shifts and watch them work. A
 
 ---
 
+<p align="center">
+  <a href="https://buymeacoffee.com/influx34"><img src="./assets/support-influx.svg" width="184" height="38" alt="Buy me a coffee"></a>
+</p>
+
 <p align="center"><a href="https://github.com/influx34?tab=repositories">All repositories</a> &nbsp; · &nbsp; <a href="https://www.curseforge.com/members/influx">CurseForge</a></p>
