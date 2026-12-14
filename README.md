@@ -10,7 +10,7 @@
 
 Spend a resource now to skip a risky draw, or save it for the next auction? Two to eight players compete for three shared goals. The same game engine runs online rooms and offline play on one device.
 
-[Explore the code](https://github.com/influx34/iyilik-hamlesi-source) &nbsp; · &nbsp; [Download the offline game](https://github.com/influx34/iyilik-hamlesi-source/archive/refs/heads/main.zip) &nbsp; · &nbsp; [Rules in Turkish](https://github.com/influx34/iyilik-hamlesi-source/blob/main/docs/Iyilik_Hamlesi_Kural_Kitapcigi_v1_4.md)
+<a href="https://iyilikhamlesi.com/"><img src="./assets/play-online.svg" width="132" height="34" align="middle" alt="Play Online"></a> &nbsp; [Explore the code](https://github.com/influx34/iyilik-hamlesi-source) &nbsp; · &nbsp; [Download the offline game](https://github.com/influx34/iyilik-hamlesi-source/archive/refs/heads/main.zip) &nbsp; · &nbsp; [Rules in Turkish](https://github.com/influx34/iyilik-hamlesi-source/blob/main/docs/Iyilik_Hamlesi_Kural_Kitapcigi_v1_4.md)
 
 <br clear="right">
 
