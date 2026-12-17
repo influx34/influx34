@@ -22,7 +22,7 @@ Spend a resource now to skip a risky draw, or save it for the next auction? Two 
 
 Assign villagers one of seven professions, pay for shifts and watch them work. A shared village economy connects the farmer's harvest, the merchant's orders and the goods each villager wants to buy.
 
-**[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/village-management)** &nbsp; · &nbsp; [Explore the code](https://github.com/influx34/village-management) &nbsp; · &nbsp; [In-game screenshots](https://github.com/influx34/village-management#seven-professions)
+<a href="https://www.curseforge.com/minecraft/mc-mods/village-management"><img src="./assets/download.svg" width="132" height="34" align="middle" alt="Download"></a> &nbsp; [Explore the code](https://github.com/influx34/village-management) &nbsp; · &nbsp; [In-game screenshots](https://github.com/influx34/village-management#seven-professions)
 
 <br clear="right">
 
