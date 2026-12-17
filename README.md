@@ -6,11 +6,11 @@
 
 ### [Müzayede](https://github.com/influx34/muzayede)
 
-**Two-player Android auction game** &nbsp; · &nbsp; Kotlin, Jetpack Compose, Material 3
+**Two-player auction game** &nbsp; · &nbsp; Kotlin Multiplatform, Compose Multiplatform
 
-Spend your last point too soon and your opponent gets to pick what goes into your lineup. Share one phone, bid on hidden items and compete for the best lineup in a single match or a tournament. Play offline with built-in judging and automatic saves.
+Spend your last point too soon and your opponent gets to choose what goes into your lineup. Share one screen for a quick match or a tournament. Play in a browser or download the game for Windows, macOS or Android. Judging and saves work offline.
 
-<a href="https://github.com/influx34/muzayede/releases/latest/download/Muzayede-Android-debug.apk"><img src="./assets/download.svg" width="132" height="34" align="middle" alt="Download"></a> &nbsp; [Explore the code](https://github.com/influx34/muzayede) &nbsp; · &nbsp; [Release notes](https://github.com/influx34/muzayede/releases/latest)
+<a href="https://influx34.github.io/muzayede/"><img src="./assets/play-online.svg" width="132" height="34" align="middle" alt="Play Online"></a> &nbsp; <a href="https://github.com/influx34/muzayede/releases/latest"><img src="./assets/download.svg" width="132" height="34" align="middle" alt="Download"></a> &nbsp; [Explore the code](https://github.com/influx34/muzayede) &nbsp; · &nbsp; [Installation guide](https://github.com/influx34/muzayede#choose-your-screen)
 
 <br clear="right">
 
