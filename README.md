@@ -10,7 +10,7 @@
 
 How much would you bid for menemen? Spend your last point and your opponent gets to decide what goes on your breakfast table. Play in Turkish on one phone, with 105 categories, offline judging and tournaments.
 
-[Download the Android APK](https://github.com/influx34/muzayede/releases/latest/download/Muzayede-debug.apk) &nbsp; · &nbsp; [Explore the code](https://github.com/influx34/muzayede) &nbsp; · &nbsp; [Release notes](https://github.com/influx34/muzayede/releases/latest)
+[Download the Android APK](https://github.com/influx34/muzayede/releases/latest/download/Muzayede-Android-debug.apk) &nbsp; · &nbsp; [Explore the code](https://github.com/influx34/muzayede) &nbsp; · &nbsp; [Release notes](https://github.com/influx34/muzayede/releases/latest)
 
 <br clear="right">
 
