@@ -14,15 +14,15 @@ Spend a resource now to skip a risky draw, or save it for the next auction? Two 
 
 <br clear="right">
 
-<a href="https://github.com/influx34/village-management"><img align="right" src="./assets/village-management.png" width="112" alt="Village Management"></a>
+<a href="https://www.curseforge.com/minecraft/mc-mods/village-management"><img align="right" src="./assets/village-management.png" width="112" alt="Village Management"></a>
 
-### [Village Management](https://github.com/influx34/village-management)
+### [Village Management](https://www.curseforge.com/minecraft/mc-mods/village-management)
 
 **Minecraft Java Edition 1.17–26.4** &nbsp; · &nbsp; Fabric, Forge & NeoForge
 
 Assign villagers one of seven professions, pay for shifts and watch them work. A shared village economy connects the farmer's harvest, the merchant's orders and the goods each villager wants to buy.
 
-[Explore the code](https://github.com/influx34/village-management) &nbsp; · &nbsp; [All downloads](https://github.com/influx34/village-management/releases) &nbsp; · &nbsp; [In-game screenshots](https://github.com/influx34/village-management#seven-professions)
+**[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/village-management)** &nbsp; · &nbsp; [Explore the code](https://github.com/influx34/village-management) &nbsp; · &nbsp; [In-game screenshots](https://github.com/influx34/village-management#seven-professions)
 
 <br clear="right">
 
