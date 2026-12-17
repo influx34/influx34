@@ -2,6 +2,18 @@
 
 ## Selected projects
 
+<a href="https://github.com/influx34/muzayede"><img align="right" src="https://raw.githubusercontent.com/influx34/muzayede/main/docs/muzayede.svg" width="112" alt="Müzayede auction gavel"></a>
+
+### [Müzayede](https://github.com/influx34/muzayede)
+
+**Two-player Android auction game** &nbsp; · &nbsp; Kotlin, Jetpack Compose, Material 3
+
+How much would you bid for menemen? Spend your last point and your opponent gets to decide what goes on your breakfast table. Play in Turkish on one phone, with 105 categories, offline judging and tournaments.
+
+[Download the Android APK](https://github.com/influx34/muzayede/releases/latest/download/Muzayede-debug.apk) &nbsp; · &nbsp; [Explore the code](https://github.com/influx34/muzayede) &nbsp; · &nbsp; [Release notes](https://github.com/influx34/muzayede/releases/latest)
+
+<br clear="right">
+
 <a href="https://github.com/influx34/iyilik-hamlesi-source"><img align="right" src="./assets/iyilik-hamlesi.png" width="112" alt="İyilik Hamlesi playing cards"></a>
 
 ### [İyilik Hamlesi](https://github.com/influx34/iyilik-hamlesi-source)
