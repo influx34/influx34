@@ -10,7 +10,7 @@
 
 Spend your last point too soon and your opponent gets to choose what goes into your lineup. Share one screen for a quick match or a tournament. Play in a browser or download the game for Windows, macOS or Android. Judging and saves work offline.
 
-<a href="https://influx34.github.io/muzayede/"><img src="./assets/play-online.svg" width="132" height="34" align="middle" alt="Play Online"></a> &nbsp; <a href="https://github.com/influx34/muzayede/releases/latest"><img src="./assets/download.svg" width="132" height="34" align="middle" alt="Download"></a> &nbsp; [Explore the code](https://github.com/influx34/muzayede) &nbsp; · &nbsp; [Installation guide](https://github.com/influx34/muzayede#choose-your-screen)
+<a href="https://influx34.github.io/muzayede/"><img src="./assets/muzayede-play.svg" width="132" height="34" align="middle" alt="Play"></a> &nbsp; [Download](https://github.com/influx34/muzayede/releases/latest) &nbsp; · &nbsp; [Explore the code](https://github.com/influx34/muzayede) &nbsp; · &nbsp; [Installation guide](https://github.com/influx34/muzayede#choose-your-screen)
 
 <br clear="right">
 
